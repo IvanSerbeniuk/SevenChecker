@@ -1429,3 +1429,6 @@ def isitnumberseven(num):
 
     elif(num == 477):
         return 'This is not number 7'
+
+    elif(num == 478):
+        return 'This is not number 7'
